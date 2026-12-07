@@ -10,3 +10,5 @@
 **Stack:** TypeScript · React · Next.js · Tailwind · Zustand · Redux Toolkit · TanStack Query · Prisma · PostgreSQL · Firebase · Vitest
 
 Commercial code stays in private company repos; the pinned projects are my own.
+
+<img src="https://streak-stats.demolab.com/?user=NataliaMahera&exclude_days=Sun,Sat&hide_border=true&background=0D1424&ring=5AD1F0&fire=6A5CF0&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=5AD1F0&sideLabels=A9B8D6&dates=7D8BA8&stroke=24324F" alt="GitHub contribution streak" />
