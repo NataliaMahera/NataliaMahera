@@ -1,8 +1,8 @@
 <img src="assets/banner.svg" alt="Nataliia Mahera, Frontend Developer: React, Next.js, TypeScript, AI-assisted development" width="100%" />
 
-2+ years shipping production React and Next.js apps, from real-time developer tools to SEO-driven marketing sites. Based in Szczecin, Poland.
+2+ years shipping production React and Next.js apps, from real-time developer tools to SEO-driven marketing sites.
 
-- Led the rebuild of a corporate site on Next.js 15: non-brand search queries up 6×, indexed pages from 8 to 26
+- Led the rebuild of a corporate site on Next.js 15: 6× more visitors from non-branded Google searches, and 26 pages in Google's index instead of 8
 - Made that site agent-ready with `llms.txt` and Markdown for AI crawlers, reaching Level 4 on isitagentready.com
 - Worked in the team behind a [Chrome DevTools extension](https://chromewebstore.google.com/detail/hosanna-devtools/epghgnobcajmnhkcablhcghiljopploj) for debugging Roku TV apps, building its real-time WebSocket inspection
 - Work AI-first with Claude Code, MCP and Agent Skills · [Claude Certified Architect](https://www.credly.com/badges/9b93adad-9383-4268-95b0-8d14c63a402a/public_url)
